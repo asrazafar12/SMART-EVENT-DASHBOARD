@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Event Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h2 class="section-title">📘 Dynamic Event Cards</h2>
+  <h3 class="section-title">📘 DOM Traversal & Selection</h3>
+
+  <div class="dashboard">
+    <h2 class="dashboard-title"> Smart Event Dashboard</h2>
+
+    <div class="content">
+    
+      <div class="card">
+        <h3>Add New Event</h3>
+
+        <input type="text" id="title" placeholder="Event Title" />
+        <input type="date" id="date" />
+
+        <select id="category">
+          <option>Conference</option>
+          <option>Workshop</option>
+          <option>Seminar</option>
+        </select>
+
+        <textarea id="description" placeholder="Description"></textarea>
+        <button onclick="addEvent()">Add Event</button>
+      </div>
+
+           <div class="card wide">
+        <div class="actions">
+          <button onclick="clearEvents()">Clear All Events</button>
+          <button onclick="addSampleEvents()">Add Sample Events</button>
+        </div>
+
+        <div id="events" class="events"></div>
+      </div>
+    </div>
+
+   
+    <div class="dom-demo">
+      <h3>DOM Manipulation Demo</h3>
+      <p id="keyDisplay">Press any key</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
